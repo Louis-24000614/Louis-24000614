@@ -23,6 +23,7 @@ I am interested in embodied AI and robotics, with hands-on experience in quadrup
 
 | Project | Description |
 | :--- | :--- |
+| **PourWorld** | Ongoing research on tracking liquid levels in transparent vessels during robotic pouring. The method combines visual evidence across image regions and video frames to handle reflections and occlusion. |
 | **Home Service Robot** | Integrated Deep Robotics X30, RM65, RealSense, OmniPicker, Jetson Orin NX, visual perception, speech interaction, and a web control console. |
 | [**pi_upper**](https://github.com/Louis-24000614/pi_upper) | Real-time robot perception system with YOLO-Seg, ArcFace, BEV mapping, and RKNN deployment. |
 | [**RM65 Eye-in-Hand Calibration**](https://github.com/Louis-24000614/RM_65_D435_Calibration) | Eye-in-hand calibration for the RM65 robotic arm and a RealSense D435 camera. |
@@ -30,8 +31,9 @@ I am interested in embodied AI and robotics, with hands-on experience in quadrup
 
 ## Awards
 
-| Year | Award |
+| Date | Award |
 | :---: | :--- |
+| Dec 2026 | Global Campus Artificial Intelligence Algorithm Elite Competition (全球校园人工智能算法精英大赛) — National Second Prize |
 | 2026 | RoboCup China, RoboCup@Home — Second Prize |
 | 2026 | China Robot and Artificial Intelligence Competition, Intelligent Culture Creativity and Innovation — National Second Prize |
 | 2026 | Mathematical Contest in Modeling — Finalist |
