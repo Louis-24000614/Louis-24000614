@@ -8,6 +8,43 @@ Undergraduate student at Nanjing University of Posts and Telecommunications.
 
 </div>
 
+## 📌 Pinned Repositories
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Island-Team/isos-aether">Island-Team/isos-aether</a></strong>
+      <p>Build robot agents with reusable skills, AI models, and support for different hardware.</p>
+      🟠 Rust &nbsp;
+      <a href="https://github.com/Island-Team/isos-aether/stargazers"><img src="https://img.shields.io/github/stars/Island-Team/isos-aether?style=flat&amp;color=2563eb" alt="Island-Team/isos-aether stars" /></a>
+      <a href="https://github.com/Island-Team/isos-aether/forks"><img src="https://img.shields.io/github/forks/Island-Team/isos-aether?style=flat&amp;color=2563eb" alt="Island-Team/isos-aether forks" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Ashex-x/Radish">Ashex-x/Radish</a></strong>
+      <p>Team Radish’s shared robotics code for RoboCup.</p>
+      🔵 Python &nbsp;
+      <a href="https://github.com/Ashex-x/Radish/stargazers"><img src="https://img.shields.io/github/stars/Ashex-x/Radish?style=flat&amp;color=2563eb" alt="Ashex-x/Radish stars" /></a>
+      <a href="https://github.com/Ashex-x/Radish/forks"><img src="https://img.shields.io/github/forks/Ashex-x/Radish?style=flat&amp;color=2563eb" alt="Ashex-x/Radish forks" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Louis-24000614/pi_upper">pi_upper</a></strong>
+      <p>Real-time perception and navigation on RK3588 with YOLO-Seg, ArcFace, and BEV mapping.</p>
+      🔵 Python &nbsp;
+      <a href="https://github.com/Louis-24000614/pi_upper/stargazers"><img src="https://img.shields.io/github/stars/Louis-24000614/pi_upper?style=flat&amp;color=2563eb" alt="pi_upper stars" /></a>
+      <a href="https://github.com/Louis-24000614/pi_upper/forks"><img src="https://img.shields.io/github/forks/Louis-24000614/pi_upper?style=flat&amp;color=2563eb" alt="pi_upper forks" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Louis-24000614/Tea">Tea</a></strong>
+      <p>A robot that uses RGB-D vision and language instructions to grasp, pour, and serve tea.</p>
+      🔵 Python &nbsp;
+      <a href="https://github.com/Louis-24000614/Tea/stargazers"><img src="https://img.shields.io/github/stars/Louis-24000614/Tea?style=flat&amp;color=2563eb" alt="Tea stars" /></a>
+      <a href="https://github.com/Louis-24000614/Tea/forks"><img src="https://img.shields.io/github/forks/Louis-24000614/Tea?style=flat&amp;color=2563eb" alt="Tea forks" /></a>
+    </td>
+  </tr>
+</table>
+
 ## About Me
 
 I am interested in embodied AI and robotics, with hands-on experience in quadruped robots, robotic arms, visual perception, speech interaction, and web-based robot control.
